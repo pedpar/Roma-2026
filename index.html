@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263b35">
+  <meta name="description" content="Itinerario personale per Roma dal 6 al 9 dicembre 2026.">
+  <title>Roma · 6–9 dicembre 2026</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeLink"><span class="brand-mark">R</span><span>Roma <small>6–9 dicembre 2026</small></span></a>
+    <button class="icon-button" id="installBtn" hidden aria-label="Installa applicazione">＋ Installa</button>
+  </header>
+  <main>
+    <section id="homeView">
+      <div class="hero">
+        <p class="eyebrow">IL TUO VIAGGIO</p>
+        <h1>Quattro giorni<br>nella città eterna.</h1>
+        <p>Programma, tappe, spostamenti e mappe in un unico posto.</p>
+        <div class="hero-meta"><span>06—09 DIC 2026</span><span>·</span><span>ROMA</span></div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">ITINERARIO</p><h2>Le giornate</h2></div><span class="muted">4 giorni</span></div>
+      <div id="dayCards" class="day-grid"></div>
+      <div class="privacy-note"><strong>Nota privacy</strong><br>Questa versione pubblica non contiene l’indirizzo dell’alloggio né dati di prenotazione personali. Puoi aggiungere note sul tuo dispositivo: restano salvate localmente.</div>
+    </section>
+
+    <section id="dayView" hidden>
+      <button class="back-link" id="backBtn">← Tutte le giornate</button>
+      <div class="day-head">
+        <p class="eyebrow" id="dayDate"></p>
+        <h1 id="dayTitle"></h1>
+        <p id="dayIntro" class="day-intro"></p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="plan">Programma</button>
+        <button class="tab" data-tab="map">Mappa</button>
+      </div>
+      <div id="planPanel">
+        <div class="timeline" id="timeline"></div>
+        <div class="notes-card">
+          <label for="dayNotes">Le tue note per questa giornata</label>
+          <textarea id="dayNotes" rows="3" placeholder="Appunti, promemoria, indirizzi..."></textarea>
+          <span class="save-status" id="saveStatus">Salvate solo su questo dispositivo</span>
+        </div>
+      </div>
+      <div id="mapPanel" hidden>
+        <div class="map-toolbar"><span id="mapCaption">Tappe della giornata</span><a id="directionsLink" target="_blank" rel="noopener">Apri indicazioni ↗</a></div>
+        <div id="map"></div>
+        <p class="map-disclaimer">La mappa e i dati cartografici richiedono una connessione. Il programma e le note restano consultabili offline dopo il primo caricamento. Le linee tratteggiate sono collegamenti schematici tra le tappe, non un percorso pedonale certificato.</p>
+        <div id="mapStops" class="map-stops"></div>
+      </div>
+    </section>
+  </main>
+  <footer><span>ROMA · DICEMBRE 2026</span><span>Creato per il tuo viaggio</span></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

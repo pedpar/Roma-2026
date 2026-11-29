@@ -1,0 +1,18 @@
+{
+  "name": "Roma · 6–9 dicembre 2026",
+  "short_name": "Roma 2026",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ed",
+  "theme_color": "#263b35",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
